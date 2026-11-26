@@ -17,11 +17,11 @@
    </zoom_setting>
    <column_width_setting>
       <NameColumnWidth column_width="218"></NameColumnWidth>
-      <ValueColumnWidth column_width="105"></ValueColumnWidth>
+      <ValueColumnWidth column_width="101"></ValueColumnWidth>
    </column_width_setting>
-   <WVObjectSize size="11" />
-   <wvobject type="divider" fp_name="divider10">
-      <obj_property name="label">input</obj_property>
+   <WVObjectSize size="20" />
+   <wvobject type="divider" fp_name="divider11">
+      <obj_property name="label">tb signals</obj_property>
       <obj_property name="DisplayName">label</obj_property>
    </wvobject>
    <wvobject fp_name="/tb_gates/i_a" type="logic">
@@ -31,10 +31,6 @@
    <wvobject fp_name="/tb_gates/i_b" type="logic">
       <obj_property name="ElementShortName">i_b</obj_property>
       <obj_property name="ObjectShortName">i_b</obj_property>
-   </wvobject>
-   <wvobject type="divider" fp_name="divider11">
-      <obj_property name="label">output</obj_property>
-      <obj_property name="DisplayName">label</obj_property>
    </wvobject>
    <wvobject fp_name="/tb_gates/o_y0" type="logic">
       <obj_property name="ElementShortName">o_y0</obj_property>
@@ -63,5 +59,45 @@
    <wvobject fp_name="/tb_gates/o_y6" type="logic">
       <obj_property name="ElementShortName">o_y6</obj_property>
       <obj_property name="ObjectShortName">o_y6</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider21">
+      <obj_property name="label">DUT</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_gates/dut/a" type="logic">
+      <obj_property name="ElementShortName">a</obj_property>
+      <obj_property name="ObjectShortName">a</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_gates/dut/b" type="logic">
+      <obj_property name="ElementShortName">b</obj_property>
+      <obj_property name="ObjectShortName">b</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_gates/dut/y0" type="logic">
+      <obj_property name="ElementShortName">y0</obj_property>
+      <obj_property name="ObjectShortName">y0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_gates/dut/y1" type="logic">
+      <obj_property name="ElementShortName">y1</obj_property>
+      <obj_property name="ObjectShortName">y1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_gates/dut/y2" type="logic">
+      <obj_property name="ElementShortName">y2</obj_property>
+      <obj_property name="ObjectShortName">y2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_gates/dut/y3" type="logic">
+      <obj_property name="ElementShortName">y3</obj_property>
+      <obj_property name="ObjectShortName">y3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_gates/dut/y4" type="logic">
+      <obj_property name="ElementShortName">y4</obj_property>
+      <obj_property name="ObjectShortName">y4</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_gates/dut/y5" type="logic">
+      <obj_property name="ElementShortName">y5</obj_property>
+      <obj_property name="ObjectShortName">y5</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_gates/dut/y6" type="logic">
+      <obj_property name="ElementShortName">y6</obj_property>
+      <obj_property name="ObjectShortName">y6</obj_property>
    </wvobject>
 </wave_config>
