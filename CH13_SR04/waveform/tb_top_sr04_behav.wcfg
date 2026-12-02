@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_top_sr04_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_top_sr04" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="240036000fs"></ZoomStartTime>
+      <ZoomEndTime time="534036001fs"></ZoomEndTime>
+      <Cursor1Time time="302836000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="125"></NameColumnWidth>
+      <ValueColumnWidth column_width="73"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="20" />
+   <wave_markers>
+      <marker time="106015000" label="" />
+      <marker time="95015000" label="" />
+   </wave_markers>
+   <wvobject type="divider" fp_name="divider43">
+      <obj_property name="label">DUT input</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_sr04/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_sr04/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_sr04/start" type="logic">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_sr04/echo" type="logic">
+      <obj_property name="ElementShortName">echo</obj_property>
+      <obj_property name="ObjectShortName">echo</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider46">
+      <obj_property name="label">Inner Signal</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_sr04/DUT/w_btn" type="logic">
+      <obj_property name="ElementShortName">w_btn</obj_property>
+      <obj_property name="ObjectShortName">w_btn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_sr04/DUT/w_distance" type="array">
+      <obj_property name="ElementShortName">w_distance[8:0]</obj_property>
+      <obj_property name="ObjectShortName">w_distance[8:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_sr04/DUT/U_SR04_CONTROLLER/w_tick_us" type="logic">
+      <obj_property name="ElementShortName">w_tick_us</obj_property>
+      <obj_property name="ObjectShortName">w_tick_us</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_sr04/DUT/U_SR04_CONTROLLER/U_FSM_SR04/c_state" type="array">
+      <obj_property name="ElementShortName">c_state[2:0]</obj_property>
+      <obj_property name="ObjectShortName">c_state[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_sr04/DUT/U_SR04_CONTROLLER/U_FSM_SR04/trigger_reg" type="logic">
+      <obj_property name="ElementShortName">trigger_reg</obj_property>
+      <obj_property name="ObjectShortName">trigger_reg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_sr04/DUT/U_SR04_CONTROLLER/U_FSM_SR04/busy_reg" type="logic">
+      <obj_property name="ElementShortName">busy_reg</obj_property>
+      <obj_property name="ObjectShortName">busy_reg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_sr04/DUT/U_SR04_CONTROLLER/U_FSM_SR04/done_reg" type="logic">
+      <obj_property name="ElementShortName">done_reg</obj_property>
+      <obj_property name="ObjectShortName">done_reg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_sr04/DUT/U_SR04_CONTROLLER/U_FSM_SR04/tick_count_reg" type="array">
+      <obj_property name="ElementShortName">tick_count_reg[15:0]</obj_property>
+      <obj_property name="ObjectShortName">tick_count_reg[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_sr04/DUT/U_SR04_CONTROLLER/U_FSM_SR04/dist_count_reg" type="array">
+      <obj_property name="ElementShortName">dist_count_reg[5:0]</obj_property>
+      <obj_property name="ObjectShortName">dist_count_reg[5:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_sr04/DUT/U_SR04_CONTROLLER/U_FSM_SR04/dist_reg" type="array">
+      <obj_property name="ElementShortName">dist_reg[8:0]</obj_property>
+      <obj_property name="ObjectShortName">dist_reg[8:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider43">
+      <obj_property name="label">DUT output</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_sr04/trigger" type="logic">
+      <obj_property name="ElementShortName">trigger</obj_property>
+      <obj_property name="ObjectShortName">trigger</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_sr04/fnd_com" type="array">
+      <obj_property name="ElementShortName">fnd_com[3:0]</obj_property>
+      <obj_property name="ObjectShortName">fnd_com[3:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_sr04/fnd_data" type="array">
+      <obj_property name="ElementShortName">fnd_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">fnd_data[7:0]</obj_property>
+   </wvobject>
+</wave_config>

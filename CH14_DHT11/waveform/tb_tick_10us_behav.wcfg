@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_fsm_dht11_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_fsm_dht11" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="22712475800fs"></ZoomStartTime>
+      <ZoomEndTime time="22712863801fs"></ZoomEndTime>
+      <Cursor1Time time="22712516000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="125"></NameColumnWidth>
+      <ValueColumnWidth column_width="69"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="22" />
+   <wave_markers>
+      <marker time="19890525000" label="" />
+      <marker time="19890535000" label="" />
+      <marker time="19890545000" label="" />
+      <marker time="19890555000" label="" />
+      <marker time="19820455000" label="" />
+      <marker time="19820465000" label="" />
+      <marker time="19820475000" label="" />
+      <marker time="19180025000" label="" />
+      <marker time="19180035000" label="" />
+      <marker time="19180045000" label="" />
+      <marker time="20450895000" label="" />
+      <marker time="20450885000" label="" />
+      <marker time="20450905000" label="" />
+      <marker time="20530935000" label="" />
+      <marker time="20530945000" label="" />
+      <marker time="20530955000" label="" />
+      <marker time="21291455000" label="" />
+      <marker time="21291465000" label="" />
+      <marker time="21291475000" label="" />
+      <marker time="21931855000" label="" />
+      <marker time="21931865000" label="" />
+      <marker time="21931875000" label="" />
+      <marker time="22692375000" label="" />
+      <marker time="22692385000" label="" />
+      <marker time="22692395000" label="" />
+      <marker time="22702385000" label="" />
+      <marker time="22702395000" label="" />
+      <marker time="22702405000" label="" />
+      <marker time="22712505000" label="" />
+      <marker time="22712515000" label="" />
+      <marker time="22712525000" label="" />
+   </wave_markers>
+   <wvobject type="divider" fp_name="divider480">
+      <obj_property name="label">DUT input</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/i_clk" type="logic">
+      <obj_property name="ElementShortName">i_clk</obj_property>
+      <obj_property name="ObjectShortName">i_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/i_reset" type="logic">
+      <obj_property name="ElementShortName">i_reset</obj_property>
+      <obj_property name="ObjectShortName">i_reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/i_start" type="logic">
+      <obj_property name="ElementShortName">i_start</obj_property>
+      <obj_property name="ObjectShortName">i_start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/i_tick_10us" type="logic">
+      <obj_property name="ElementShortName">i_tick_10us</obj_property>
+      <obj_property name="ObjectShortName">i_tick_10us</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/i_pos_edge" type="logic">
+      <obj_property name="ElementShortName">i_pos_edge</obj_property>
+      <obj_property name="ObjectShortName">i_pos_edge</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/i_neg_edge" type="logic">
+      <obj_property name="ElementShortName">i_neg_edge</obj_property>
+      <obj_property name="ObjectShortName">i_neg_edge</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider494">
+      <obj_property name="label">Present Value</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/DUT/c_state" type="array">
+      <obj_property name="ElementShortName">c_state[2:0]</obj_property>
+      <obj_property name="ObjectShortName">c_state[2:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/DUT/tick_count_reg" type="array">
+      <obj_property name="ElementShortName">tick_count_reg[10:0]</obj_property>
+      <obj_property name="ObjectShortName">tick_count_reg[10:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/DUT/bit_count_reg" type="array">
+      <obj_property name="ElementShortName">bit_count_reg[5:0]</obj_property>
+      <obj_property name="ObjectShortName">bit_count_reg[5:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/DUT/data_reg" type="array">
+      <obj_property name="ElementShortName">data_reg[39:0]</obj_property>
+      <obj_property name="ObjectShortName">data_reg[39:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/DUT/dht11_io_reg" type="logic">
+      <obj_property name="ElementShortName">dht11_io_reg</obj_property>
+      <obj_property name="ObjectShortName">dht11_io_reg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/DUT/dht11_io_control_reg" type="logic">
+      <obj_property name="ElementShortName">dht11_io_control_reg</obj_property>
+      <obj_property name="ObjectShortName">dht11_io_control_reg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/DUT/done_reg" type="logic">
+      <obj_property name="ElementShortName">done_reg</obj_property>
+      <obj_property name="ObjectShortName">done_reg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/DUT/valid_reg" type="logic">
+      <obj_property name="ElementShortName">valid_reg</obj_property>
+      <obj_property name="ObjectShortName">valid_reg</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider480">
+      <obj_property name="label">DUT output</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/o_data" type="array">
+      <obj_property name="ElementShortName">o_data[39:0]</obj_property>
+      <obj_property name="ObjectShortName">o_data[39:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/o_dht11_io" type="logic">
+      <obj_property name="ElementShortName">o_dht11_io</obj_property>
+      <obj_property name="ObjectShortName">o_dht11_io</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/o_dht11_io_control" type="logic">
+      <obj_property name="ElementShortName">o_dht11_io_control</obj_property>
+      <obj_property name="ObjectShortName">o_dht11_io_control</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/o_done" type="logic">
+      <obj_property name="ElementShortName">o_done</obj_property>
+      <obj_property name="ObjectShortName">o_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fsm_dht11/o_valid" type="logic">
+      <obj_property name="ElementShortName">o_valid</obj_property>
+      <obj_property name="ObjectShortName">o_valid</obj_property>
+   </wvobject>
+</wave_config>

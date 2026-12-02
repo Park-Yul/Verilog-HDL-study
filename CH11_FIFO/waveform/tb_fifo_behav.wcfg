@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_fifo_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_fifo" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="2890001fs"></ZoomEndTime>
+      <Cursor1Time time="140fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="125"></NameColumnWidth>
+      <ValueColumnWidth column_width="81"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="17" />
+   <wvobject type="divider" fp_name="divider371">
+      <obj_property name="label">DUT input</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo/push" type="logic">
+      <obj_property name="ElementShortName">push</obj_property>
+      <obj_property name="ObjectShortName">push</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo/pop" type="logic">
+      <obj_property name="ElementShortName">pop</obj_property>
+      <obj_property name="ObjectShortName">pop</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo/wdata" type="array">
+      <obj_property name="ElementShortName">wdata[7:0]</obj_property>
+      <obj_property name="ObjectShortName">wdata[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider82">
+      <obj_property name="label">Inner Signal</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo/DUT/we_w" type="logic">
+      <obj_property name="ElementShortName">we_w</obj_property>
+      <obj_property name="ObjectShortName">we_w</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider371">
+      <obj_property name="label">DUT output</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo/rdata" type="array">
+      <obj_property name="ElementShortName">rdata[7:0]</obj_property>
+      <obj_property name="ObjectShortName">rdata[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo/full" type="logic">
+      <obj_property name="ElementShortName">full</obj_property>
+      <obj_property name="ObjectShortName">full</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo/empty" type="logic">
+      <obj_property name="ElementShortName">empty</obj_property>
+      <obj_property name="ObjectShortName">empty</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider83">
+      <obj_property name="label">Testbench Signal</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo/push_cnt" type="array">
+      <obj_property name="ElementShortName">push_cnt[1:0]</obj_property>
+      <obj_property name="ObjectShortName">push_cnt[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo/pop_cnt" type="array">
+      <obj_property name="ElementShortName">pop_cnt[1:0]</obj_property>
+      <obj_property name="ObjectShortName">pop_cnt[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo/full_flag" type="logic">
+      <obj_property name="ElementShortName">full_flag</obj_property>
+      <obj_property name="ObjectShortName">full_flag</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo/empty_flag" type="logic">
+      <obj_property name="ElementShortName">empty_flag</obj_property>
+      <obj_property name="ObjectShortName">empty_flag</obj_property>
+   </wvobject>
+</wave_config>
